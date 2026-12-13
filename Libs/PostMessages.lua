@@ -1,10 +1,8 @@
-ADDON_NAME, ns = ...
+ADDON_NAME, nswt = ...
 
-ns.PostMessages = ns.PostMessages or {}
-local post = ns.PostMessages
-local utils = ns.UtilsLib
-
-local L = ns.Locales.L
+nswt.PostMessages = nswt.PostMessages or {}
+local post = nswt.PostMessages
+local Lt = nswt.Localizations.Lt
 --======================================================================
 --                          POST MESSAGE METHODS
 -- =====================================================================
@@ -152,10 +150,11 @@ local function createMsgFrame(title)
     return f
 end
 
-local frameTitle = string.format("%s User Messages:", L["ADDON_LOADED_MSG"])
+local frameTitle = string.format("%s User Messages:", Lt["ADDON_LOADED_MSG"])
 
 local infoNotificationFrame = createMsgFrame( frameTitle )
 function post:message( msg )
 	infoNotificationFrame.Text:Insert( msg )
 	infoNotificationFrame:Show()
 end
+nswt.PostMessages.loaded = true

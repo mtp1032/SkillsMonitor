@@ -4,12 +4,12 @@
 -- Date: October, 2026
 --=================================================================================
 
-local ADDON_NAME, ns = ...
+local ADDON_NAME, nswt = ...
 
-ns.GlobalAuditor = ns.GlobalAuditor or {}
+nswt.GlobalAuditor = nswt.GlobalAuditor or {}
 
-local global = ns.GlobalAuditor
-local post = ns.PostMessages
+local global = nswt.GlobalAuditor
+local post = nswt.PostMessages
 
 -- Private snapshot storage
 local globalsSnapshot = nil

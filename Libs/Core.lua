@@ -3,14 +3,14 @@
 -- Author: Michael Peterson
 -- Date: October, 2026
 
-local ADDON_NAME, ns = ...
+local ADDON_NAME, nswt = ...  -- name space wow threads
 
-ns.Core = ns.Core or {}
-local core = ns.Core
+nswt.Core = nswt.Core or {}
+local core = nswt.Core
 
 local MAJOR = 0
 local MINOR = 9
-local PATCH = 5
+local PATCH = 8
 local gitVersion = MAJOR * 10000 + MINOR * 100 + PATCH
 local localizedVersion = string.format("%d.%d.%d", MAJOR, MINOR, PATCH)  
 -----------------------------------------------------------------
@@ -39,11 +39,12 @@ local function getExpansionName()
 end
 
 
--- returns: gitversion, addonName = core:getAddonInfo()
+-- libName, gitVersion, localizedVersion, expansionName = core:getLibnfo()
 function core:getLibInfo()
+    local libName = "WoWThreadsLib"
     local expansionName = getExpansionName()
-    return gitVersion, localizedVersion, expansionName
+    return libName, gitVersion, localizedVersion, expansionName
 end
 
-ns.Core.loaded = true
+nswt.Core.loaded = true
 
