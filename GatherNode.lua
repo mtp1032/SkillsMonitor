@@ -7,9 +7,6 @@ local ADDON_NAME, ns = ...
 ns.GatherNode = ns.GatherNode or {}
 local dbg = ns.Debug
 
-if not ns.SkillsMessages.loaded then
-    error("SkillsMessages.lua not loaded")
-end
 if dbg:debuggingIsEnabled() then
     print("SkillsMessages.lua loaded.")
 end

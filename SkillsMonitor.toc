@@ -17,9 +17,8 @@
 # LibStub plus The library's Lua files 
 Libs\LibStub\LibStub.lua
 Libs\Core.lua
-Libs\Locales.lua
+Libs\Localizations.lua
 Libs\PostMessages.lua
-Libs\UtilsLib.lua
 Libs\WoWThreadsLib.lua 
 
 Locales.lua 
